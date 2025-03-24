@@ -1,3 +1,5 @@
+# VisionGuard: AI for Safer Driving
+
 ## Inspiration
 
 Driving in extreme conditions like icy roads and blizzards often leads to accidents due to poor visibility or slippery surfaces. Having personally experienced car accidents caused by vehicles losing control on ice, it’s clear how critical it is to ensure that drivers are cautious and aware. Similarly, my teammates from the crowded Bay Area face challenges with complex road systems and traffic, where crashes are just as frequent. This inspired us to develop VisionGuard, a system that leverages AI to analyze driver behavior and road conditions in real-time, ultimately helping drivers make safer decisions. Our goal is to build smarter driving tools that reduce accidents and save lives.
