@@ -1,4 +1,6 @@
 # VisionGuard: AI for Safer Driving
+TreeHacks Grand Prize (Tesla)
+Our Devpost page: https://devpost.com/software/visionguard-smart-vision-for-smarter-driving
 
 ## Inspiration
 
